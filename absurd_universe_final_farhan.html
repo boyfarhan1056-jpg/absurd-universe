@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070914">
+<title>ABSURD UNIVERSE // FARHAN EDITION</title>
+<style>
+:root{--bg:#070914;--panel:#10162b;--panel2:#151e38;--line:#2b395d;--cyan:#72f5ff;--pink:#ff72d2;--violet:#a994ff;--gold:#ffd979;--text:#f4f6ff;--muted:#aab4d1;--green:#8dffc9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,#172958 0,transparent 36%),radial-gradient(ellipse at 95% 26%,#3b1748 0,transparent 34%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 60%),radial-gradient(1px 1px at 80px 120px,#9ff 50%,transparent 60%),radial-gradient(1px 1px at 160px 70px,#fff 50%,transparent 60%);background-size:210px 170px;animation:stars 42s linear infinite}
+@keyframes stars{to{background-position:210px 170px}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 18px #68f3ff16}50%{box-shadow:0 0 32px #68f3ff36}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{width:min(1050px,92%);margin:auto;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;color:var(--muted);font-size:.8rem;gap:8px}
+.logo{color:var(--cyan);font-weight:950;letter-spacing:2px}.navright{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.pill{border:1px solid var(--line);border-radius:99px;padding:7px 10px;background:#0c1224bb}
+.hero{text-align:center;padding:36px 0 22px}.tag{display:inline-block;border:1px solid #465782;border-radius:99px;padding:6px 12px;color:var(--cyan);font-size:.7rem;letter-spacing:2px}
+h1{font-size:clamp(2.5rem,10vw,5.7rem);line-height:.95;margin:20px 0 12px;letter-spacing:-3px;text-shadow:0 0 26px #65f4ff55}h1 span{color:var(--cyan)}
+.subtitle{color:var(--muted);margin:0}
+.owner{margin:22px auto 0;padding:18px;border:1px solid #46547f;border-radius:20px;background:linear-gradient(120deg,#142440e8,#29163de8);max-width:700px;animation:glow 4s infinite}
+.owner small{display:block;color:var(--pink);letter-spacing:2px;font-weight:850}.owner strong{display:block;font-size:clamp(1.45rem,5vw,2.4rem);margin:5px 0;text-shadow:0 0 20px #ff68d255}.owner em{font-size:.82rem;color:var(--muted);font-style:normal}
+.hero-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.stat{background:#10152add;border:1px solid var(--line);border-radius:15px;padding:13px;text-align:center}.stat b{display:block;color:var(--cyan);font-size:1.4rem}.stat span{font-size:.68rem;color:var(--muted);letter-spacing:.5px}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:28px 2px 12px;gap:10px}.sectionhead h2{margin:0;font-size:1.1rem}.sectionhead small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}
+.card{background:linear-gradient(145deg,#151b32ed,#0d1222f5);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 35px #0005;backdrop-filter:blur(8px);min-width:0}
+.card h3{font-size:1rem;margin:0 0 8px}.card p{color:var(--muted);font-size:.88rem;line-height:1.5;margin:7px 0 13px}
+button{border:1px solid #4b5a83;background:#1a2440;color:white;padding:10px 13px;border-radius:12px;font-weight:750;cursor:pointer;transition:.18s;font:inherit;font-size:.84rem}
+button:active{transform:scale(.96)}button:hover{border-color:var(--cyan);box-shadow:0 0 18px #65f4ff33}
+.primary{background:linear-gradient(100deg,#176a7c,#56336e);border:0}.danger{border-color:#743d70;color:#ff9ce0}.gold{border-color:#8a7139;color:var(--gold)}
+.output{margin-top:11px;padding:12px;border-radius:12px;background:#080b17;border:1px dashed #394364;min-height:44px;color:var(--cyan);line-height:1.5;font-size:.87rem;overflow-wrap:anywhere}
+.big{font-size:2.25rem;margin:5px 0}.center{text-align:center}
+.progress{height:9px;border-radius:99px;background:#252d48;overflow:hidden;margin:11px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:width .35s}
+input{width:100%;padding:11px;border:1px solid var(--line);border-radius:11px;background:#080b17;color:var(--text);font:inherit;margin:4px 0 10px}
+.achievement-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.achievement{border:1px solid var(--line);border-radius:13px;padding:11px;background:#0a1020;color:var(--muted);font-size:.78rem}.achievement.unlocked{border-color:#8b7445;color:var(--gold);background:#211b12}
+.achievement b{display:block;color:var(--text);font-size:.85rem;margin:3px 0}
+.gamebox{background:radial-gradient(circle at center,#1b2d4a,#0a1020 70%);border:1px solid #3b5278;border-radius:15px;padding:16px;text-align:center}
+#target{font-size:3.2rem;display:block;min-height:62px;cursor:pointer;user-select:none;touch-action:manipulation}
+.smallmuted{font-size:.75rem;color:var(--muted)}
+footer{text-align:center;color:#7782a5;font-size:.78rem;padding:30px 0 38px;line-height:1.7}
+#toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;background:#202844;border:1px solid #52618a;padding:11px 16px;border-radius:12px;transition:.25s;z-index:9;text-align:center;width:max-content;max-width:90%;font-size:.85rem}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#modal{position:fixed;inset:0;background:#02040bdc;display:none;place-items:center;padding:18px;z-index:8}
+#modal.show{display:grid}.modalbox{max-width:440px;width:100%;background:#11182d;border:1px solid #52618a;border-radius:20px;padding:22px;text-align:center;box-shadow:0 20px 70px #000b}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}nav{align-items:flex-start}.pill{font-size:.68rem}.hero{padding-top:25px}.sectionhead{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo">AU // FINAL BUILD</div><div class="navright"><span class="pill">● REALITAS: MERAGUKAN</span><span class="pill" id="saveStatus">AUTO-SAVE: AKTIF</span></div></nav>
+<header class="hero">
+ <div class="tag">MULTIVERSE ONLINE • BUILD ∞</div>
+ <h1>ABSURD <span>UNIVERSE</span></h1>
+ <p class="subtitle">Ketika logika pensiun dan kekacauan naik jabatan.</p>
+ <div class="owner">
+  <small>PENCIPTA • PEMILIK • PENGACAU UTAMA</small>
+  <strong>FARHAN THE OMNIGABUT</strong>
+  <em>“Penguasa 99.999 dimensi, CEO Departemen Ketidakjelasan, dan satu-satunya makhluk yang bisa bikin semesta buffering.”</em>
+ </div>
+ <div class="hero-actions"><button class="primary" onclick="scrollToSection('laboratorium')">🚀 MASUK KE SEMESTA</button><button onclick="showProfile()">👑 PROFIL PENGUASA</button></div>
+</header>
+
+<section class="stats">
+ <div class="stat"><b id="clickCount">0</b><span>AKSI KEKACAUAN</span></div>
+ <div class="stat"><b id="chaos">0%</b><span>CHAOS METER</span></div>
+ <div class="stat"><b id="level">1</b><span>LEVEL OMNIGABUT</span></div>
+ <div class="stat"><b id="coins">0</b><span>KOIN 🗿</span></div>
+</section>
+
+<div class="sectionhead"><h2>🧪 Laboratorium Kekacauan</h2><small>Gunakan dengan kebijaksanaan yang tidak tersedia.</small></div>
+<section class="grid" id="laboratorium">
+ <article class="card"><h3>🗿 Tombol Terlarang</h3><p>Dilarang diklik oleh semua makhluk, termasuk yang sudah membaca larangan ini.</p><button class="danger" onclick="forbidden()">JANGAN DIKLIK</button><div class="output" id="forbiddenOut">Status: tombol masih punya harga diri.</div></article>
+ <article class="card"><h3>🎲 Generator Alasan</h3><p>Alasan premium untuk situasi yang tidak premium.</p><button class="primary" onclick="excuse()">BUAT ALASAN</button><div class="output" id="excuseOut">Menunggu wahyu dari kulkas...</div></article>
+ <article class="card"><h3>🧠 Scanner Kegabutan</h3><p>Analisis dari Laboratorium Tidak Jelas™.</p><button class="primary" onclick="boredom()">SCAN SEKARANG</button><div class="output" id="boredomOut">Belum ada data korban.</div></article>
+ <article class="card center"><h3>🐟 Prof. Lele Wijaksana</h3><div class="big">🐟</div><p id="fishText">Saya dosen filsafat air. Silakan, murid darat.</p><button onclick="fishTalk()">AJAK DISKUSI</button></article>
+ <article class="card"><h3>🌀 Portal Antardimensi</h3><p>Tujuan ditentukan oleh kambing kuantum.</p><button class="primary" onclick="portal()">BUKA PORTAL</button><div class="output" id="portalOut">Koordinat belum ditemukan.</div></article>
+ <article class="card"><h3>📡 Kondisi Semesta</h3><div class="big" id="universeStatus">STABIL?</div><p id="universeDesc">Server sedang bertanya siapa dirinya.</p><button onclick="statusUpdate()">DIAGNOSIS</button></article>
+ <article class="card"><h3>🏆 Gelar Kehormatan</h3><p>Gelar berdasarkan tingkat gangguan terhadap sistem.</p><button class="gold" onclick="getTitle()">AMBIL GELAR</button><div class="output" id="titleOut">Gelar masih disegel RT semesta.</div></article>
+ <article class="card"><h3>⚡ Reaktor Kekacauan</h3><p>Isi meter sampai 100%. Fisika tidak bertanggung jawab.</p><button class="danger" onclick="reactor()">LEPASKAN CHAOS</button><div class="progress"><span id="bar"></span></div><div class="output" id="reactorOut">Reaktor: tidur siang.</div></article>
+ <article class="card"><h3>📢 Siaran Kerajaan</h3><p>Kirim pesan resmi ke seluruh dimensi (dan tiga ekor cicak).</p><input id="messageInput" maxlength="90" placeholder="Tulis titah absurd..."><button onclick="broadcast()">SIARKAN</button><div class="output" id="messageOut">Menunggu titah Maharaja Omnigabut.</div></article>
+</section>
+
+<div class="sectionhead"><h2>🎮 Mini-game: Tangkap 🗿</h2><small>Refleksmu diuji oleh batu berpendidikan.</small></div>
+<section class="card">
+ <div class="gamebox"><div class="smallmuted" id="gameInfo">Tekan MULAI. Ketuk 🗿 sebanyak mungkin dalam 10 detik!</div><span id="target">🗿</span><button class="primary" id="gameButton" onclick="startGame()">MULAI GAME</button><p class="smallmuted">Skor terbaik: <b id="bestScore">0</b></p></div>
+</section>
+
+<div class="sectionhead"><h2>🏅 Arsip Prestasi</h2><small>Bukti bahwa waktumu telah digunakan secara tidak produktif.</small></div>
+<section class="card"><div class="achievement-list" id="achievements"></div></section>
+
+<div class="sectionhead"><h2>⚖️ Dekrit Kerajaan Farhan</h2></div>
+<section class="card center"><div class="big">👑</div><p>Mulai hari ini, semua sendok wajib punya SIM. Bebek boleh rapat kabinet setiap Selasa. Siapa pun yang menyebut website ini normal akan dikirim ke dimensi tugas matematika.</p><button class="gold" onclick="toast('Dekrit disahkan. Bebek sudah menghubungi pengacara.')">SAHKAN DEKRIT</button></section>
+<footer>ABSURD UNIVERSE • FARHAN EDITION<br>Dibuat dengan 0% logika, 100% kekacauan, dan satu ikan yang terlalu banyak membaca.<br><button onclick="resetProgress()">RESET PROGRES</button></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal"><div class="modalbox"><div class="big">👑</div><h2>ARSIP PENGUASA</h2><p><b>Farhan the Omnigabut</b><br>Jabatan: Supreme Director of Nonsense<br>Kekuatan: Mengubah “sebentar” menjadi 7 musim.<br>Kelemahan: Baterai 1% dan disuruh beli kecap.</p><button class="primary" onclick="closeModal()">KEMBALI KE REALITAS</button></div></div>
+<script>
+const defaults={clicks:0,chaos:0,coins:0,best:0,unlocked:[]};
+let data={...defaults};
+try{const saved=JSON.parse(localStorage.getItem('absurdUniverseSave')||'null');if(saved)data={...defaults,...saved}}catch(e){}
+let gameTimer=null,gameActive=false,gameScore=0,gameEnd=0,audioOn=false,audioCtx=null;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function save(){try{localStorage.setItem('absurdUniverseSave',JSON.stringify(data));document.getElementById('saveStatus').textContent='AUTO-SAVE: AKTIF'}catch(e){document.getElementById('saveStatus').textContent='SAVE: NONAKTIF'}}
+function update(){document.getElementById('clickCount').textContent=data.clicks;document.getElementById('chaos').textContent=data.chaos+'%';document.getElementById('level').textContent=1+Math.floor(data.clicks/5);document.getElementById('coins').textContent=data.coins;document.getElementById('bar').style.width=data.chaos+'%';document.getElementById('bestScore').textContent=data.best;renderAchievements();save()}
+function act(n=5,coins=1){data.clicks++;data.chaos=Math.min(100,data.chaos+n);data.coins+=coins;checkAchievements();update()}
+function toast(m){const e=document.getElementById('toast');e.textContent=m;e.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>e.classList.remove('show'),2300)}
+function forbidden(){act(9,2);document.getElementById('forbiddenOut').textContent=pick(['KAMU MELAKUKANNYA. Bebek keamanan sudah mencatat namamu.','Tombol mengajukan surat pengunduran diri.','Selamat! Tersangka klik antardimensi ditemukan.','Tidak terjadi apa-apa. Itu bagian paling menyeramkan.','Farhan membangunkan 3 naga administrasi.'])}
+function excuse(){act(3);document.getElementById('excuseOut').textContent=pick(['Wi-Fi sedang mencari jati diri.','Otak sedang update, estimasi selesai tahun 2088.','Tugas kabur bersama sendal kiri.','Kucing tetangga mengubah hukum gravitasi.','Saya menunggu tanda tangan Kerajaan Lele.'])}
+function boredom(){act(5);let n=Math.floor(Math.random()*101);document.getElementById('boredomOut').textContent='Skor: '+n+'/100 — '+(n<25?'Masih ada harapan.':n<55?'Gabut tingkat kelurahan.':n<80?'Sudah menyatu dengan sofa.':'GABUT KOSMIK. Farhan pun terdiam.')}
+function fishTalk(){act(2);document.getElementById('fishText').textContent=pick(['Blub. Jangan percaya ikan yang bisa berjalan.','Aku pernah jadi manusia, tapi lupa password KTP.','2 + 2 = ikan. Sudah dibahas di konferensi air.','Udang punya grup rahasia. Aku tidak bisa bicara banyak.','Kamu terlihat seperti orang yang menyimpan charger rusak.'])}
+function portal(){act(8,3);document.getElementById('portalOut').textContent=pick(['Planet yang semua penduduknya bernama Budi.','Ruang tunggu BPJS dimensi 8.','Sendal legendaris +4 wibawa ditemukan.','Ayam sedang mengadili awan.','Portal ditutup karena belum bayar parkir.'])}
+function statusUpdate(){act(4);let s=pick([['STABIL?','Semesta berjalan sesuai bug yang direncanakan.'],['ERROR 404','Logika tidak ditemukan.'],['MIRING','Gravitasi sedang banyak pikiran.'],['AMAN (KATANYA)','Bebek penjaga sedang tidur.'],['MODE FARHAN','Realitas meminta cuti tahunan.']]);document.getElementById('universeStatus').textContent=s[0];document.getElementById('universeDesc').textContent=s[1]}
+function getTitle(){act(6,5);document.getElementById('titleOut').textContent=pick(['Kaisar Wi-Fi Dimensi Ketujuh','Lord Farhan, Penakluk Jemuran Kosmik','Direktur Perusahaan Bebek','Maharaja Sendal Sebelah Kiri','Grandmaster Pengangguran Antargalaksi','Pemegang Sertifikat Tidak Ada Kerjaan'])}
+function reactor(){act(13,2);document.getElementById('reactorOut').textContent=data.chaos===100?'REAKTOR MAX! Semesta minta restart.':'Energi chaos naik. Panik adalah fitur premium.';if(data.chaos===100)toast('PERINGATAN: realitas mulai buffering!')}
+function broadcast(){let m=document.getElementById('messageInput').value.trim();if(!m){toast('Isi pesan dulu, Yang Mulia.');return}act(5,2);document.getElementById('messageOut').textContent='📢 PENGUMUMAN: “'+m+'” — disahkan Farhan, CEO kekacauan.';document.getElementById('messageInput').value=''}
+function showProfile(){document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+const achievementDefs=[['first','👣','Jejak Pertama','Lakukan 1 aksi.'],['chaos25','🌪️','Angin Ribut','Capai chaos 25%.'],['chaos100','💥','Kiamat Receh','Penuhi chaos 100%.'],['click25','🖱️','Jari Kesurupan','Lakukan 25 aksi.'],['rich','🪙','Konglomerat Lele','Kumpulkan 25 koin.'],['gamer','🎮','Pemburu Batu','Mainkan mini-game.']];
+function checkAchievements(){const checks={first:data.clicks>=1,chaos25:data.chaos>=25,chaos100:data.chaos>=100,click25:data.clicks>=25,rich:data.coins>=25,gamer:data.best>=1};for(const [id,ok] of Object.entries(checks)){if(ok&&!data.unlocked.includes(id)){data.unlocked.push(id);toast('🏆 Achievement terbuka: '+achievementDefs.find(a=>a[0]===id)[2])}}}
+function renderAchievements(){const el=document.getElementById('achievements');if(!el)return;el.innerHTML='';achievementDefs.forEach(a=>{const on=data.unlocked.includes(a[0]);const d=document.createElement('div');d.className='achievement'+(on?' unlocked':'');const icon=document.createElement('span');icon.textContent=a[1]+' ';const b=document.createElement('b');b.textContent=a[2];const small=document.createElement('span');small.textContent=on?'TERBUKA ✓':a[3];d.append(icon,b,small);el.appendChild(d)})}
+function startGame(){if(gameActive)return;gameActive=true;gameScore=0;gameEnd=Date.now()+10000;document.getElementById('gameButton').textContent='GAME BERJALAN...';document.getElementById('gameInfo').textContent='WAKTU: 10 detik • SKOR: 0';document.getElementById('target').textContent='🗿';gameTimer=setInterval(()=>{let left=Math.max(0,Math.ceil((gameEnd-Date.now())/1000));document.getElementById('gameInfo').textContent='WAKTU: '+left+' detik • SKOR: '+gameScore;if(left<=0)endGame()},100)}
+document.getElementById('target').addEventListener('click',()=>{if(!gameActive)return;gameScore++;document.getElementById('target').textContent=pick(['🗿','🐸','🍉','🦆','🥔']);document.getElementById('gameInfo').textContent='WAKTU: '+Math.max(0,Math.ceil((gameEnd-Date.now())/1000))+' detik • SKOR: '+gameScore});
+function endGame(){clearInterval(gameTimer);gameActive=false;data.best=Math.max(data.best,gameScore);data.coins+=Math.floor(gameScore/2);data.clicks+=Math.max(1,Math.floor(gameScore/3));data.chaos=Math.min(100,data.chaos+Math.min(15,gameScore));checkAchievements();update();document.getElementById('gameButton').textContent='MAIN LAGI';document.getElementById('gameInfo').textContent='SELESAI! Skor: '+gameScore+' • Koin bonus: '+Math.floor(gameScore/2);document.getElementById('target').textContent='🏁';toast('Game selesai! Jari masih aman?')}
+function resetProgress(){if(!confirm('Yakin reset semua progres ABSURD UNIVERSE?'))return;data={...defaults};save();update();toast('Progres direset. Semesta kembali pura-pura normal.')}
+update();
+</script>
+</body>
+</html>
